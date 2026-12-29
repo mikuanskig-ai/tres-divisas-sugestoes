@@ -1,0 +1,31 @@
+name: "💡 Ideia"
+description: Algo que você colocaria no jogo
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      placeholder: "Ex.: poder amarrar as pessoas. Umas se soltam e correm, outras se soltam e te batem, outras não se soltam."
+    validations:
+      required: true
+  - type: dropdown
+    id: parte
+    attributes:
+      label: É sobre o quê?
+      options:
+        - Personagens e história
+        - Missões
+        - Carros e motos
+        - Armas e briga
+        - Cidade e mapa
+        - Polícia
+        - Dinheiro, casas e negócios
+        - Outra coisa
+    validations:
+      required: true
+  - type: textarea
+    id: exemplo
+    attributes:
+      label: Já viu parecido em outro jogo?
+      description: Se tiver foto ou vídeo de exemplo, arraste para cá.

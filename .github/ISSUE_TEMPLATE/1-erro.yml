@@ -1,0 +1,49 @@
+name: "🐞 Erro"
+description: Alguma coisa quebrou, sumiu, travou ou ficou estranha
+labels: ["erro"]
+body:
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: Arraste a foto ou o vídeo para cá.
+      placeholder: "Ex.: subi a ladeira de moto e ela atravessou o muro."
+    validations:
+      required: true
+  - type: dropdown
+    id: cidade
+    attributes:
+      label: Onde foi?
+      options:
+        - Santa Tezera do Oeste
+        - Estrada (BR)
+        - Fez no Iguaçu
+        - Cidade do Oeste
+        - Menu, celular ou mapa
+        - Não sei
+    validations:
+      required: true
+  - type: input
+    id: perto
+    attributes:
+      label: Perto do quê?
+      placeholder: "Ex.: na frente do mercado, no trevo, na ponte"
+  - type: dropdown
+    id: vezes
+    attributes:
+      label: Acontece sempre?
+      options:
+        - Sempre
+        - Às vezes
+        - Só aconteceu uma vez
+        - Não testei de novo
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do jogo
+      description: Aparece embaixo, à esquerda, no menu do jogo.
+      placeholder: "Ex.: 2.7.0"
+    validations:
+      required: true

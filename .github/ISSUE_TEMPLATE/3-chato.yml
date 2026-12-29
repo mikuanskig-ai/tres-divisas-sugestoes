@@ -1,0 +1,21 @@
+name: "👎 Ficou chato"
+description: Funciona, mas cansou, ficou difícil demais ou não deu para entender
+labels: ["chato"]
+body:
+  - type: textarea
+    id: parte
+    attributes:
+      label: Que parte?
+      placeholder: "Ex.: a missão de seguir o carro. Perdi cinco vezes e não entendi por quê."
+    validations:
+      required: true
+  - type: textarea
+    id: melhor
+    attributes:
+      label: Como ficaria melhor?
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do jogo
+      description: Aparece embaixo, à esquerda, no menu do jogo.
+      placeholder: "Ex.: 2.7.0"
