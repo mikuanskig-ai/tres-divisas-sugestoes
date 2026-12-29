@@ -4,11 +4,15 @@ Aqui você baixa o jogo e conta o que achou. Não precisa saber programar.
 
 ## Baixar o jogo
 
+Não precisa de conta para baixar.
+
 1. Abra **Releases**, na coluna da direita (no celular, mais para baixo da página).
 2. Na versão mais nova, clique em **Instalar-TresDivisas.exe**. É para Windows.
 3. O Windows pode mostrar um aviso azul, porque o jogo não tem assinatura paga. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ## Como mandar
+
+Para mandar, precisa de uma conta grátis no GitHub. O que você escreve aqui fica visível para todo mundo, então não coloque telefone nem outro dado pessoal.
 
 1. Clique em **Issues**, no alto da página, e depois em **New issue**.
 2. Escolha **Erro**, **Ideia** ou **Ficou chato**.
